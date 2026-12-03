@@ -1,6 +1,6 @@
 {
   "tgg-slots-server": {
-    "version": "1.16.2",
+    "version": "1.16.3",
     "last_supported_version": "1.8.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
@@ -8,43 +8,48 @@
       "1.8.0": "Admin session analytics; cashier sphere offset, radius, and preview ped adoption; player death guard and deposit callback fixes; table-game settings apply after resource restart; default table betting time 20s; reconcile stale online player presence on admin refresh.",
       "1.14.1": "Editable external banking bridges with okokBanking support; society deposits, owner withdrawals and upkeep; durable payment journals, casino-side reservations, recovery and admin reconciliation.",
       "1.15.1": "Session stability, treasury accounting and performance fixes.",
-      "1.16.2": "Improved nearby casino streaming performance and machine screen updates. Fixed duplicate cashier history entries and transaction timestamps while preserving item exchange details."
+      "1.16.2": "Improved nearby casino streaming performance and machine screen updates. Fixed duplicate cashier history entries and transaction timestamps while preserving item exchange details.",
+      "1.16.3": "Fix casino initialization queries on MariaDB 10.3."
     }
   },
   "tgg-slots-lucky-fruits": {
-    "version": "1.9.2",
+    "version": "1.10.1",
     "last_supported_version": "1.6.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
       "1.6.0": "Malfunction disclaimer on info panel; TeamsGG logo layout AVIF assets; win screen display tweaks. Aligned with tgg-slots-server 1.8.0.",
-      "1.9.2": "Jackpot settlement and startup recovery fixes."
+      "1.9.2": "Jackpot settlement and startup recovery fixes.",
+      "1.10.1": "Reuse the verified account lookup when resuming a pending spin."
     }
   },
   "tgg-slots-fruit-cocktail": {
-    "version": "1.9.2",
+    "version": "1.10.1",
     "last_supported_version": "1.6.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
       "1.6.0": "Malfunction disclaimer on info panel; TeamsGG logo layout AVIF assets; win screen display tweaks. Aligned with tgg-slots-server 1.8.0.",
-      "1.9.2": "Jackpot settlement and startup recovery fixes."
+      "1.9.2": "Jackpot settlement and startup recovery fixes.",
+      "1.10.1": "Reuse the verified account lookup when resuming a pending spin."
     }
   },
   "tgg-slots-orbit": {
-    "version": "1.7.1",
+    "version": "1.8.1",
     "last_supported_version": "1.6.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
       "1.6.0": "Subtle grid info button and rules modal; TeamsGG logo layout AVIF assets; currency formatting improvements. Aligned with tgg-slots-server 1.8.0.",
-      "1.7.1": "Failed-bet reporting and UI startup fixes."
+      "1.7.1": "Failed-bet reporting and UI startup fixes.",
+      "1.8.1": "Check session ownership and action limits once per betting action."
     }
   },
   "tgg-slots-plinko": {
-    "version": "1.7.1",
+    "version": "1.8.1",
     "last_supported_version": "1.6.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
       "1.6.0": "Subtle grid info button and rules modal; TeamsGG logo layout AVIF assets; currency formatting improvements. Aligned with tgg-slots-server 1.8.0.",
-      "1.7.1": "Session metrics and UI startup fixes."
+      "1.7.1": "Session metrics and UI startup fixes.",
+      "1.8.1": "Use the same opening balance for the player and spectators."
     }
   },
   "tgg-slots-casino": {
@@ -57,11 +62,12 @@
     }
   },
   "tgg-slots-crash": {
-    "version": "1.1.1",
+    "version": "1.2.1",
     "last_supported_version": "1.0.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
-      "1.1.1": "Session metrics and lobby handoff fixes."
+      "1.1.1": "Session metrics and lobby handoff fixes.",
+      "1.2.1": "Read the machine balance once on safe Mines reveals."
     }
   },
   "tgg-slots-custom": {
@@ -73,11 +79,12 @@
     }
   },
   "tgg-slots-golden-frog": {
-    "version": "1.1.2",
+    "version": "1.2.1",
     "last_supported_version": "1.0.0",
     "last_supported_version_date": "2026-10-11",
     "changelog": {
-      "1.1.2": "Spin recovery and UI startup fixes."
+      "1.1.2": "Spin recovery and UI startup fixes.",
+      "1.2.1": "Reuse the verified account lookup when resuming a pending spin."
     }
   },
   "tgg-slots-hunted": {
